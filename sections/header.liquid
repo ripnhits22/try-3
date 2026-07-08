@@ -1,0 +1,15 @@
+<header class="site-header">
+  <a class="logo" href="{{ routes.root_url }}">{{ section.settings.logo_text }}</a>
+  <nav>
+    <a href="{{ routes.root_url }}">Home</a>
+    <a href="/collections/all">Packs</a>
+    <a href="/pages/contact">Contact</a>
+    <a href="{{ routes.cart_url }}">Cart {{ cart.item_count }}</a>
+  </nav>
+</header>
+{% schema %}
+{
+  "name": "Header",
+  "settings": [{"type":"text","id":"logo_text","label":"Logo text","default":"INFERNO PACK"}]
+}
+{% endschema %}

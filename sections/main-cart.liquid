@@ -1,0 +1,2 @@
+<section class="plain-page"><h1>Your Cart</h1>{% if cart.empty? %}<p>Your cart is empty.</p><a class="btn primary" href="/collections/all">Shop packs</a>{% else %}<form action="{{ routes.cart_url }}" method="post"><ul>{% for item in cart.items %}<li>{{ item.product.title }} × {{ item.quantity }} — {{ item.final_line_price | money }}</li>{% endfor %}</ul><button class="btn primary" name="checkout">Checkout</button></form>{% endif %}</section>
+{% schema %}{"name":"Cart"}{% endschema %}

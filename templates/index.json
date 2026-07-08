@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "hero": { "type": "inferno-hero" },
+    "cards": { "type": "inferno-feature-cards" },
+    "drop": { "type": "inferno-drop" },
+    "newsletter": { "type": "inferno-newsletter" }
+  },
+  "order": ["hero", "cards", "drop", "newsletter"]
+}

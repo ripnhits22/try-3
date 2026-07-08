@@ -1,0 +1,29 @@
+<section class="features inferno-section">
+  <div class="section-title"><p class="eyebrow">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2></div>
+  <div class="feature-grid">
+    {% for block in section.blocks %}
+      <article class="feature-card" {{ block.shopify_attributes }}>
+        <span>{{ block.settings.number }}</span>
+        <h3>{{ block.settings.title }}</h3>
+        <p>{{ block.settings.text }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Inferno feature cards",
+  "settings": [
+    {"type":"text","id":"eyebrow","label":"Eyebrow","default":"WHY COLLECTORS WANT IT"},
+    {"type":"text","id":"heading","label":"Heading","default":"Built to feel like a premium drop"}
+  ],
+  "blocks": [
+    {"type":"card","name":"Feature card","settings":[
+      {"type":"text","id":"number","label":"Number","default":"01"},
+      {"type":"text","id":"title","label":"Title","default":"Fire Artwork"},
+      {"type":"textarea","id":"text","label":"Text","default":"A dark molten look with red-hot details made to stand out online and in hand."}
+    ]}
+  ],
+  "presets": [{"name":"Inferno feature cards","blocks":[{"type":"card"},{"type":"card","settings":{"number":"02","title":"Collector Energy","text":"Designed around chase-card excitement, sealed product hype, and premium presentation."}},{"type":"card","settings":{"number":"03","title":"Launch Ready","text":"Add products, connect checkout, and start selling from Shopify."}}]}]
+}
+{% endschema %}

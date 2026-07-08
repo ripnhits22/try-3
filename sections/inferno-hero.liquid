@@ -1,0 +1,54 @@
+<section class="hero inferno-section hero-{{ section.id }}" style="--hero-min: {{ section.settings.hero_height }}vh; --pack-width: {{ section.settings.pack_width }}px; --pack-x: {{ section.settings.pack_x }}px; --pack-y: {{ section.settings.pack_y }}px; --copy-x: {{ section.settings.copy_x }}px; --copy-y: {{ section.settings.copy_y }}px; --copy-max: {{ section.settings.copy_width }}px; --hero-gap: {{ section.settings.hero_gap }}px; --glow-strength: {{ section.settings.glow_strength | divided_by: 100.0 }}; --ember-count: {{ section.settings.ember_count }};">
+  {% if section.settings.show_embers %}<div class="embers" data-embers="{{ section.settings.ember_count }}"></div>{% endif %}
+  <div class="hero-copy align-{{ section.settings.text_align }}">
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    <h1>{{ section.settings.heading }}</h1>
+    <p class="subhead">{{ section.settings.subheading }}</p>
+    <div class="hero-actions align-{{ section.settings.text_align }}">
+      <a class="btn primary" href="{{ section.settings.button_link }}">{{ section.settings.button_text }}</a>
+      {% if section.settings.show_second_button %}<a class="btn ghost" href="{{ section.settings.second_button_link }}">{{ section.settings.second_button_text }}</a>{% endif %}
+    </div>
+  </div>
+  <div class="pack-stage">
+    <div class="glow"></div>
+    {% if section.settings.pack_image != blank %}
+      <img src="{{ section.settings.pack_image | image_url: width: 1200 }}" alt="Inferno Pack" loading="eager">
+    {% else %}
+      <img src="{{ 'inferno-pack.png' | asset_url }}" alt="Inferno Pack" loading="eager">
+    {% endif %}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Inferno hero adjustable",
+  "settings": [
+    {"type":"header","content":"Text"},
+    {"type":"text","id":"eyebrow","label":"Eyebrow","default":"LIMITED DROP • PREMIUM TCG PACKS"},
+    {"type":"text","id":"heading","label":"Heading","default":"ELEVATE YOUR COLLECTION"},
+    {"type":"textarea","id":"subheading","label":"Subheading","default":"Open the heat. Chase rare cards. Build your collection with a premium pack experience made for serious collectors."},
+    {"type":"select","id":"text_align","label":"Text alignment","default":"left","options":[{"value":"left","label":"Left"},{"value":"center","label":"Center"},{"value":"right","label":"Right"}]},
+    {"type":"range","id":"copy_width","label":"Text box width","min":360,"max":900,"step":20,"unit":"px","default":620},
+    {"type":"range","id":"copy_x","label":"Move text left/right","min":-250,"max":250,"step":10,"unit":"px","default":0},
+    {"type":"range","id":"copy_y","label":"Move text up/down","min":-250,"max":250,"step":10,"unit":"px","default":0},
+    {"type":"header","content":"Buttons"},
+    {"type":"text","id":"button_text","label":"Main button text","default":"Shop the Drop"},
+    {"type":"url","id":"button_link","label":"Main button link","default":"/collections/all"},
+    {"type":"checkbox","id":"show_second_button","label":"Show second button","default":true},
+    {"type":"text","id":"second_button_text","label":"Second button text","default":"View Packs"},
+    {"type":"url","id":"second_button_link","label":"Second button link","default":"/collections/all"},
+    {"type":"header","content":"Pack image"},
+    {"type":"image_picker","id":"pack_image","label":"Pack image"},
+    {"type":"range","id":"pack_width","label":"Pack image size","min":220,"max":760,"step":10,"unit":"px","default":480},
+    {"type":"range","id":"pack_x","label":"Move pack left/right","min":-350,"max":350,"step":10,"unit":"px","default":0},
+    {"type":"range","id":"pack_y","label":"Move pack up/down","min":-350,"max":350,"step":10,"unit":"px","default":0},
+    {"type":"range","id":"glow_strength","label":"Orange glow strength","min":0,"max":200,"step":10,"unit":"%","default":100},
+    {"type":"header","content":"Layout"},
+    {"type":"range","id":"hero_height","label":"Hero height","min":55,"max":100,"step":5,"unit":"vh","default":90},
+    {"type":"range","id":"hero_gap","label":"Space between text and pack","min":0,"max":140,"step":10,"unit":"px","default":40},
+    {"type":"header","content":"Moving orange dots"},
+    {"type":"checkbox","id":"show_embers","label":"Show moving orange dots","default":true},
+    {"type":"range","id":"ember_count","label":"Amount of moving dots","min":10,"max":90,"step":5,"default":45}
+  ],
+  "presets": [{"name":"Inferno hero adjustable"}]
+}
+{% endschema %}

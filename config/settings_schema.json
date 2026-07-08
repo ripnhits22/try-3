@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Theme settings",
+    "settings": [
+      { "type": "color", "id": "accent", "label": "Accent color", "default": "#ff4b14" },
+      { "type": "color", "id": "background", "label": "Background", "default": "#050505" }
+    ]
+  }
+]

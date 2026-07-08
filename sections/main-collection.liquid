@@ -1,0 +1,2 @@
+<section class="plain-page"><h1>{{ collection.title | default: 'Packs' }}</h1><div class="products-grid">{% for product in collection.products %}<a class="product-card" href="{{ product.url }}">{% if product.featured_image %}<img src="{{ product.featured_image | image_url: width: 500 }}" alt="{{ product.title }}">{% endif %}<h3>{{ product.title }}</h3><p>{{ product.price | money }}</p></a>{% else %}<p>Add products to this collection in Shopify.</p>{% endfor %}</div></section>
+{% schema %}{"name":"Collection"}{% endschema %}
