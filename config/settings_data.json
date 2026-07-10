@@ -1,1 +1,31 @@
-{ "current": { "accent": "#ff4b14", "background": "#050505" } }
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "accent": "#ff4b14",
+    "background": "#050505",
+    "sections": {
+      "header": {
+        "type": "header",
+        "settings": {
+          "logo_text": "INFERNO PACKS"
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "settings": {
+          "heading": "Inferno Pack",
+          "text": "Premium trading card packs built for collectors chasing the heat."
+        }
+      }
+    },
+    "content_for_index": []
+  }
+}

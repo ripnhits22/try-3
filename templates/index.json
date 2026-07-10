@@ -1,9 +1,68 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
-    "hero": { "type": "inferno-hero" },
-    "cards": { "type": "inferno-feature-cards" },
-    "drop": { "type": "inferno-drop" },
-    "newsletter": { "type": "inferno-newsletter" }
+    "hero": {
+      "type": "inferno-hero",
+      "settings": {
+        "eyebrow": "PREMIUM TCG PACKS",
+        "heading": "ELEVATE YOUR COLLECTION",
+        "subheading": "Open the heat. Chase rare cards. Build your collection with a premium pack experience made for serious collectors.",
+        "text_align": "left",
+        "copy_width": 620,
+        "copy_x": 0,
+        "copy_y": 0,
+        "button_text": "Shop the Drop",
+        "button_link": "shopify://collections/all",
+        "show_second_button": true,
+        "second_button_text": "View Packs",
+        "second_button_link": "shopify://collections/all",
+        "pack_width": 480,
+        "pack_x": 0,
+        "pack_y": 0,
+        "glow_strength": 100,
+        "hero_height": 90,
+        "hero_gap": 40,
+        "show_embers": true,
+        "ember_count": 45
+      }
+    },
+    "cards": {
+      "type": "inferno-feature-cards",
+      "settings": {
+        "eyebrow": "WHY COLLECTORS WANT IT",
+        "heading": "Built to feel like a premium drop"
+      }
+    },
+    "drop": {
+      "type": "inferno-drop",
+      "settings": {
+        "eyebrow": "THE HEAT IS RISING",
+        "heading": "DON'T MISS OUT",
+        "text": "Use this section for your release date, limited stock announcement, pull rates, or collector message.",
+        "button_text": "Enter the Drop",
+        "button_link": "shopify://collections/all"
+      }
+    },
+    "newsletter": {
+      "type": "inferno-newsletter",
+      "settings": {
+        "eyebrow": "JOIN THE FIRE LIST",
+        "heading": "Get first access to new pack drops."
+      }
+    }
   },
-  "order": ["hero", "cards", "drop", "newsletter"]
+  "order": [
+    "hero",
+    "cards",
+    "drop",
+    "newsletter"
+  ]
 }
